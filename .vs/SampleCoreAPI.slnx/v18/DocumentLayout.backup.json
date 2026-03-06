@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\weather\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\weather\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\weather\\models\\forecastresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\weather\\models\\forecastresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\weather\\models\\currentweatherresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\weather\\models\\currentweatherresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\weather\\models\\weatherrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\weather\\models\\weatherrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\weather\\models\\weatherresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\weather\\models\\weatherresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|c:\\users\\saurabh.kalekar\\source\\repos\\samplecoreapi\\samplecoreapi\\samplecoreapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{112BE750-834B-A1AE-9E56-03543431074A}|SampleCoreAPI\\SampleCoreAPI.csproj|solutionrelative:samplecoreapi\\samplecoreapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrentWeatherResponse.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\CurrentWeatherResponse.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Weather\\Models\\CurrentWeatherResponse.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\CurrentWeatherResponse.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Weather\\Models\\CurrentWeatherResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:51:36.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherService.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\WeatherService.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Weather\\WeatherService.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\WeatherService.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Weather\\WeatherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:23:14.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherRequest.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\WeatherRequest.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Weather\\Models\\WeatherRequest.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\WeatherRequest.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Weather\\Models\\WeatherRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:50:19.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherController.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Controllers\\WeatherController.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Controllers\\WeatherController.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Controllers\\WeatherController.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Controllers\\WeatherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:29:55.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Program.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:27:12.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForecastResponse.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\ForecastResponse.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Weather\\Models\\ForecastResponse.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\ForecastResponse.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Weather\\Models\\ForecastResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:52:51.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherResponse.cs",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\WeatherResponse.cs",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\Weather\\Models\\WeatherResponse.cs",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\Weather\\Models\\WeatherResponse.cs",
+              "RelativeToolTip": "SampleCoreAPI\\Weather\\Models\\WeatherResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T04:43:07.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\appsettings.json",
+              "RelativeToolTip": "SampleCoreAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T04:20:36.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SampleCoreAPI",
+              "DocumentMoniker": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\SampleCoreAPI.csproj",
+              "RelativeDocumentMoniker": "SampleCoreAPI\\SampleCoreAPI.csproj",
+              "ToolTip": "C:\\Users\\saurabh.kalekar\\source\\repos\\SampleCoreAPI\\SampleCoreAPI\\SampleCoreAPI.csproj",
+              "RelativeToolTip": "SampleCoreAPI\\SampleCoreAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T04:25:13.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

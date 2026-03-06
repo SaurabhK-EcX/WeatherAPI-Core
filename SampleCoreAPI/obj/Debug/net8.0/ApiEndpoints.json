@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "SampleCoreAPI.Controllers.WeatherController",
+    "Method": "Current",
+    "RelativePath": "api/Weather/current",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SampleCoreAPI.Weather.Models.WeatherRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SampleCoreAPI.Controllers.WeatherController",
+    "Method": "Forecast",
+    "RelativePath": "api/Weather/forecast",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SampleCoreAPI.Weather.Models.WeatherRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
